@@ -102,4 +102,4 @@ However, once I started implementing those features, things became more difficul
 
 - Display inspiring book quotes on the homepage
 
-- Create an "About" page to share the story behind Sip & Flip
+- Update the "About" page to share the story behind Sip & Flip
