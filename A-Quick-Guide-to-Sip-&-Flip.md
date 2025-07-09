@@ -29,6 +29,35 @@ A cozy café-themed web app where users can browse, search, and reserve books �
 - Displays all books that the user has reserved
 - Retains consistent layout and design with main book page
 
+### Drink Ordering System
+
+- Users can browse a list of drinks.
+
+- Each drink includes name, image, and description.
+
+- Option to add a drink to their order/cart.
+
+-Sort or filter drinks by categories like:
+
+>  Coffee
+
+>  Tea
+
+> Smoothies
+
+### Drink Detail Page
+
+- Integrates Wikipedia content (e.g., history, origin).
+- Auto-fetch and display short historical background for the drink.
+
+### 📂 Reserved Drinks Page
+- Store and display user orders.
+- Link to order details
+
+### Drink Details Page
+- Show History & Description of a drink from Wikipedia.
+
+
 ### 🖼️ Clean UI with Book Cards
 - Each book displayed as a visual card
 - Includes image, description, rating, and a reserve button
