@@ -44,7 +44,7 @@ Initially, the scope of this project extends beyond what has been implemented so
 
 This project follows the Model-View-Controller (MVC) architectural pattern to maintain a clear separation of concerns, improve maintainability, and organize code effectively.
 
-1. 🗂 Model (M) – Data & Business Logic
+1. 🗂 Model (M) – Data 
 
    **user.json**: Manages user details, past orders, and borrowed books.
 
@@ -68,13 +68,14 @@ This project follows the Model-View-Controller (MVC) architectural pattern to ma
 
    **order.ejs**: Displays user's drink order history.
 
-   **favorites.ejs**: Displays user's favorite drinks and books.
-
    **books.ejs**: Shows available books for borrowing.
 
    **reservedBooks.ejs**: Lists reserved books.
 
    **contact.ejs**: Displays a contact form for user inquiries.
+
+   **about.ejs**: A short introduction to the Sip & Flip.
+
 
 3. Controller (C) – Request Handling
 
