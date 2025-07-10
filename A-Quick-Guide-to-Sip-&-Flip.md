@@ -5,7 +5,6 @@ A cozy café-themed web app where users can browse, search, and reserve books �
 
 ---
 ## 🔑 Key Features of *Sip and Flip*
-
 ### 📚 Book Display with Ratings
 - Showcases a variety of books with:
   - Cover image
@@ -13,10 +12,12 @@ A cozy café-themed web app where users can browse, search, and reserve books �
   - Genre & description
   - Star rating (e.g., ⭐ 4.5)
   - Availability status
+![displayBooks](https://github.com/elhamatokhi/Sip-and-Flip/blob/83eebee78cb64f16f467db800af7bdf6e5a0f24d/public/images/displayBooks.png)
 
 ### 🔍 Search & Filter
 - Users can search books by **title** or **author**
 - Gracefully handles no-match results with a friendly message
+![search&filter](https://github.com/elhamatokhi/Sip-and-Flip/blob/83eebee78cb64f16f467db800af7bdf6e5a0f24d/public/images/search%26filter.png)
 
 ### 📝 Book Reservation System
 - Users can **reserve books** that are available
@@ -24,10 +25,12 @@ A cozy café-themed web app where users can browse, search, and reserve books �
   - Title, author, description, image
   - Timestamp of reservation
 - Clear success and error messages shown on action
+![reseve](https://github.com/elhamatokhi/Sip-and-Flip/blob/83eebee78cb64f16f467db800af7bdf6e5a0f24d/public/images/reserve.png)
 
 ### 📂 Reserved Books Page
 - Displays all books that the user has reserved
 - Retains consistent layout and design with main book page
+![reseve](https://github.com/elhamatokhi/Sip-and-Flip/blob/2010d7c53604dc701aaafe0170bf3a354dbd6c0a/public/images/reservedBooks.png)
 
 ### Drink Ordering System
 
@@ -44,18 +47,18 @@ A cozy café-themed web app where users can browse, search, and reserve books �
 >  Tea
 
 > Smoothies
+![Drink menu](https://github.com/elhamatokhi/Sip-and-Flip/blob/e6add6999186d251d7094877f0b7eac956dbdf56/public/images/reservedDrinks.png)
 
 ### Drink Detail Page
-
 - Integrates Wikipedia content (e.g., history, origin).
 - Auto-fetch and display short historical background for the drink.
+
+![Drink menu](https://github.com/elhamatokhi/Sip-and-Flip/blob/e6add6999186d251d7094877f0b7eac956dbdf56/public/images/drinkdetails.png)
 
 ### 📂 Reserved Drinks Page
 - Store and display user orders.
 - Link to order details
-
-### Drink Details Page
-- Show History & Description of a drink from Wikipedia.
+![Drink menu](https://github.com/elhamatokhi/Sip-and-Flip/blob/7f0c3db6846b5ce252f8c1c6a3e7aa4f219477ed/public/images/orders.png)
 
 
 ### 🖼️ Clean UI with Book Cards
@@ -67,7 +70,9 @@ A cozy café-themed web app where users can browse, search, and reserve books �
 ### 💬 Success/Error Feedback
 - Friendly messages shown for:
   - Successful reservation
+![Success](https://github.com/elhamatokhi/Sip-and-Flip/blob/7f0c3db6846b5ce252f8c1c6a3e7aa4f219477ed/public/images/success.png)
   - Errors like double booking
+![Success](https://github.com/elhamatokhi/Sip-and-Flip/blob/02d37942dd6bb151061cdd98b7f71f5176d89ab8/public/images/failure.png)
 
 ### 📦 JSON-Based Book Storage
 - Book data is managed via a structured `books.json` file
@@ -79,6 +84,9 @@ A cozy café-themed web app where users can browse, search, and reserve books �
 - Uses custom CSS and layout
 - Icons via FontAwesome for interactive buttons
 - Styled for a café + book-lover aesthetic
+- Mobile Friendly
+
+![mobile-1](https://github.com/elhamatokhi/Sip-and-Flip/blob/ed96b12ce74c9cdfbf7ff29abc107eb0a1a113cd/public/images/mobile-1.png)
 
 ### 🛠️ Built with Express.js + EJS
 - Backend: **Node.js + Express**
@@ -87,8 +95,12 @@ A cozy café-themed web app where users can browse, search, and reserve books �
  - `/books`: View all available books or search by title/author
  - `/reserve`:  Reserve a selected book
  - `/drinksMenu`:  View all available drinks on the café menu
- - `/contact`:  Get a random drink recommendation
+ - `/random` : Get a random drink.
  - `/`: Home page with tagline, navigation, and random drink/book highlights
+ - `/orders/:name`: Get drink details using its name in order list.
+ - `/orders`: Get ordered drinks. 
+ - `/about`: Shows about page.
+ - `/contact`: Displays a contact form.
 
 ### 📆 Timestamped Reservations
 - Each reservation records the current date and time
