@@ -148,7 +148,7 @@ Unlike many other projects, I didn’t struggle much with sketching a roadmap or
 
 However, once I started implementing those features, things became more difficult. Some ideas turned out to be unrealistic given the time and resources. At the beginning, I found myself doubting whether I could complete everything. Then, I began narrowing down the scope, focusing on essential features first, with plans to add others in later versions. Importantly, guidance from my professor was invaluable, it boosted my confidence and helped me save a lot of time by prioritizing and refining the project scope. Moving forward, I focused on delivering a solid core app and left room for future improvements.
 
-Here is the [Wireframes](https://github.com/elhamatokhi/Sip-and-Flip/tree/ce6fbb1861b51dd7788d54f83cc950d19e040054/public/PDF's) I drew. It's a little bit missy but it shows how I tried to plan the project. It includes so many features that I could not implement.
+Here is the [Wireframes](https://github.com/elhamatokhi/Sip-and-Flip/tree/ddbdc1c814ffa2b61cc8a21a4442184020550b44/public/PDFs) I drew. It's a little bit missy but it shows how I tried to plan the project. It includes so many features that I could not implement.
 
 >💡 Future Ideas
 
