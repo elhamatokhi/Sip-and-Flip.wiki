@@ -25,8 +25,6 @@ This project is primarily an implementation of an old idea shared by me and my s
 
 - 📱 Smooth experience across desktop and mobile devices.
 
-- 🛠 Focused on usability, with a pleasant aesthetic.
-
 ## Scope and functionalities I plan to implement
 
 Initially, the scope of this project extends beyond what has been implemented so far. I believe it requires further development and can be enhanced with more features and a better tech stack. Key improvements include integrating a database, adding login functionality to provide a personalized experience for users, and — my favorite part — enabling feedback and reviews.
