@@ -21,10 +21,20 @@ A cozy café-themed web app where users can browse, search, and reserve books �
 
 ### 📝 Book Reservation System
 - Users can **reserve books** that are available
-- Reservation data includes:
-  - Title, author, description, image
-  - Timestamp of reservation
-- Clear success and error messages shown on action
+
+Reservation buttons behave dynamically:
+
+“Reserve” button is active and clickable if the book is available
+
+  *  Once reserved by the user, the button changes to “Reserved” and is disabled to prevent double booking.
+
+  *  For books that are unavailable or already reserved by another user, the button shows “Not Available” and is disabled.
+
+Users receive immediate feedback on reservation actions:
+
+   *  Success message when reservation completes
+   *  Error message if trying to reserve a book twice or if the book becomes unavailable during the action
+
 ![reseve](https://github.com/elhamatokhi/Sip-and-Flip/blob/83eebee78cb64f16f467db800af7bdf6e5a0f24d/public/images/reserve.png)
 
 ### 📂 Reserved Books Page
@@ -32,21 +42,22 @@ A cozy café-themed web app where users can browse, search, and reserve books �
 - Retains consistent layout and design with main book page
 ![reseve](https://github.com/elhamatokhi/Sip-and-Flip/blob/2010d7c53604dc701aaafe0170bf3a354dbd6c0a/public/images/reservedBooks.png)
 
-### Drink Ordering System
+### ☕ Drink Ordering System
 
 - Users can browse a list of drinks.
 
 - Each drink includes name, image, and description.
 
-- Option to add a drink to their order/cart.
+- Option to add a drink to their cart.
 
--Sort or filter drinks by categories like:
+- Sort or filter drinks by categories like:
 
 >  Coffee
 
 >  Tea
 
 > Smoothies
+- Add drinks to a session-based order/cart
 ![Drink menu](https://github.com/elhamatokhi/Sip-and-Flip/blob/e6add6999186d251d7094877f0b7eac956dbdf56/public/images/reservedDrinks.png)
 
 ### Drink Detail Page
@@ -55,11 +66,15 @@ A cozy café-themed web app where users can browse, search, and reserve books �
 
 ![Drink menu](https://github.com/elhamatokhi/Sip-and-Flip/blob/e6add6999186d251d7094877f0b7eac956dbdf56/public/images/drinkdetails.png)
 
-### 📂 Reserved Drinks Page
-- Store and display user orders.
-- Link to order details
-![Drink menu](https://github.com/elhamatokhi/Sip-and-Flip/blob/7f0c3db6846b5ce252f8c1c6a3e7aa4f219477ed/public/images/orders.png)
 
+### 🛒 Cart & Order Management
+- View current order with all selected drinks
+
+- Modify quantities or remove items from the cart
+
+- Place orders, which get stored persistently
+
+- View all past orders and delete orders if needed
 
 ### 🖼️ Clean UI with Book Cards
 - Each book displayed as a visual card
