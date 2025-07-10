@@ -1,6 +1,5 @@
 # Welcome to the Sip-and-Flip wiki!
 
-### ☕ Core Concept:
 A cozy café-themed web app where users can browse, search, and reserve books — combining the love for coffee and reading.
 
 ---
@@ -12,7 +11,7 @@ A cozy café-themed web app where users can browse, search, and reserve books �
   - Genre & description
   - Star rating (e.g., ⭐ 4.5)
   - Availability status
-![displayBooks](https://github.com/elhamatokhi/Sip-and-Flip/blob/83eebee78cb64f16f467db800af7bdf6e5a0f24d/public/images/displayBooks.png)
+![displayBooks](https://github.com/elhamatokhi/Sip-and-Flip/blob/ed4336c0140e5d691db78e843e287fa7cb880f7e/public/images/displayBooks.png)
 
 ### 🔍 Search & Filter
 - Users can search books by **title** or **author**
@@ -35,12 +34,12 @@ Users receive immediate feedback on reservation actions:
    *  Success message when reservation completes
    *  Error message if trying to reserve a book twice or if the book becomes unavailable during the action
 
-![reseve](https://github.com/elhamatokhi/Sip-and-Flip/blob/83eebee78cb64f16f467db800af7bdf6e5a0f24d/public/images/reserve.png)
+![reseve](https://github.com/elhamatokhi/Sip-and-Flip/blob/ed4336c0140e5d691db78e843e287fa7cb880f7e/public/images/reserve.png)
 
 ### 📂 Reserved Books Page
 - Displays all books that the user has reserved
 - Retains consistent layout and design with main book page
-![reseve](https://github.com/elhamatokhi/Sip-and-Flip/blob/2010d7c53604dc701aaafe0170bf3a354dbd6c0a/public/images/reservedBooks.png)
+![reseveDBooks](https://github.com/elhamatokhi/Sip-and-Flip/blob/ed4336c0140e5d691db78e843e287fa7cb880f7e/public/images/reservedBooks.png)
 
 ### ☕ Drink Ordering System
 
@@ -76,11 +75,15 @@ Users receive immediate feedback on reservation actions:
 
 - View all past orders and delete orders if needed
 
+![cart](https://github.com/elhamatokhi/Sip-and-Flip/blob/ed4336c0140e5d691db78e843e287fa7cb880f7e/public/images/cart.png)
+
 ### 🖼️ Clean UI with Book Cards
 - Each book displayed as a visual card
 - Includes image, description, rating, and a reserve button
 - Unavailable books have a disabled “Not Available” button
 - Inspired by this mockup: [Figma Design](https://www.figma.com/design/8A9mNCcVfKujV0qhss1QL7/Co-Choc-Cafe--Community-?node-id=79-818&p=f&t=WZ6LRdXgsd1b3dZ0-0)
+
+![figma Mockup](https://github.com/elhamatokhi/Sip-and-Flip/blob/ed4336c0140e5d691db78e843e287fa7cb880f7e/public/images/mockup.png)
 
 ### 💬 Success/Error Feedback
 - Friendly messages shown for:
@@ -88,12 +91,6 @@ Users receive immediate feedback on reservation actions:
 ![Success](https://github.com/elhamatokhi/Sip-and-Flip/blob/7f0c3db6846b5ce252f8c1c6a3e7aa4f219477ed/public/images/success.png)
   - Errors like double booking
 ![Success](https://github.com/elhamatokhi/Sip-and-Flip/blob/02d37942dd6bb151061cdd98b7f71f5176d89ab8/public/images/failure.png)
-
-### 📦 JSON-Based Book Storage
-- Book data is managed via a structured `books.json` file
-- Includes fields like:
-  - `title`, `author`, `genre`, `description`
-  - `rating`, `image`, `availability`
 
 ### 🎨 Responsive Design
 - Uses custom CSS and layout
@@ -120,6 +117,12 @@ Users receive immediate feedback on reservation actions:
 ### 📆 Timestamped Reservations
 - Each reservation records the current date and time
 - Useful for tracking, organizing, or future overdue logic
+
+### 📦 JSON-Based Book Storage
+- Book data is managed via a structured `books.json` file
+- Includes fields like:
+  - `title`, `author`, `genre`, `description`
+  - `rating`, `image`, `availability`
 
 ## Architecture explanation (folder structure, how routes/controllers/data flow)
 
